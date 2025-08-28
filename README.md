@@ -56,5 +56,6 @@ mysql -u root -p < student_analysis.sql
 - Using joins, subqueries, aggregations, and views effectively
 ---
 ## 👤 Author
-- Pratik Pawar
+- Bhavesh Patil
 - B.Tech Computer Engineering Student
+
